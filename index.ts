@@ -8,6 +8,7 @@ import Queues from './queues';
 import Routes from './routes';
 import Middleware from './middleware';
 import { AZURE_MACROS, AZURE_TOOLS } from './ai';
+import env from './env';
 
 /**
  * reactory-azure - the Microsoft Graph integration module.
@@ -28,6 +29,7 @@ const reactoryAzure: Reactory.Server.IReactoryModule & { queues: any[] } = {
   description: 'Reactory Azure Module - Microsoft Graph integration and Azure Blob Storage',
   dependencies: ['core.ReactoryServer@1.0.0'],
   priority: 0,
+  env,
 
   graphDefinitions: GraphqlDefinitions,
 
